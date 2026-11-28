@@ -1,0 +1,4 @@
+# git-pulse-cli uses Python standard library modules (subprocess, argparse, json, datetime, collections)
+# Optional development & testing tools:
+pytest>=7.4.0
+ruff>=0.4.0
